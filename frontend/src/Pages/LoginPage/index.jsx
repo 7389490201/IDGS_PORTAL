@@ -49,7 +49,7 @@ function LoginPage() {
                 <Button
                   type="submit"
                   className="mt-4 w-100 fw-bold shadow-sm"
-                  style={{ backgroundColor: '#e9d368', border: 'none' }}
+                  style={{ backgroundColor: '#1a346f', border: 'none' }}
                 >
                   Login
                 </Button>

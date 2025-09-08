@@ -3,7 +3,7 @@ import { Carousel } from 'react-bootstrap'
 
 function CarouselImg() {
     return (
-        <Carousel data-bs-theme="dark"
+        <Carousel data-bs-theme="light"
             style={{ maxHeight: '400px', borderRadius: '10px', overflow: 'hidden' }}
             className="d-none d-md-block">
             <Carousel.Item>
