@@ -37,7 +37,7 @@ function Header() {
 
                     <Navbar.Collapse id="responsive-navbar-nav">
                         <Nav className="ms-auto">
-                            <Nav.Link> <CiWallet />Wallet :450</Nav.Link>
+
                             <NavDropdown title="Gaurav Soni" id="collapsible-nav-dropdown">
                                 <NavDropdown.Item href="#action/3.2">
                                     siddhivinayakonline01@gmail.com
@@ -49,6 +49,7 @@ function Header() {
                                     <BiLogOutCircle /> <span>Logout</span>
                                 </NavDropdown.Item>
                             </NavDropdown>
+                            <Nav.Link> <CiWallet />Wallet :450</Nav.Link>
                         </Nav>
 
                     </Navbar.Collapse>

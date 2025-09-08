@@ -1,10 +1,25 @@
 import React from 'react'
 import Layout from '../../Components/Layout'
+import CardComponent from '../../Components/CardComponent'
+import imageSrc from "../../assets/Image/mpedistric.png"
 
 function MpeDistric() {
     return (
         <Layout sidebar>
-            Mpedistric
+            <CardComponent
+                imageSrc={imageSrc}
+                text={"Income Certificate"}
+                linkTo={"/mpedistric/form"}
+
+            />
+            <CardComponent
+                imageSrc={imageSrc}
+                text={"Domicile Certificate"}
+            />
+            <CardComponent
+                imageSrc={imageSrc}
+                text={"Caste Certificate"}
+            />
         </Layout>
     )
 }
