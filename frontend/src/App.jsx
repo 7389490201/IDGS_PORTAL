@@ -1,20 +1,18 @@
 import React, { useState, useEffect } from "react";
 import LoginPage from "./Pages/LoginPage";
+import RetailerPage from "./Pages/RetailerPage";
+import { Route, Routes } from "react-router-dom";
 // import Loader from "./Components/Loader";
 
 function App() {
-  // const [loading, setLoading] = useState(true);
 
-  // useEffect(() => {
-  //   setTimeout(() => {
-  //     setLoading(false);
-  //   }, 3000); // API call complete hone tak loader dikhayega
-  // }, []);
 
   return (
     <>
-      {/* {loading ? <Loader /> : <Header />} */}
-      <LoginPage />
+      <Routes>
+        <Route path="/" element={<LoginPage />} />
+        <Route path="/dashboard" element={<RetailerPage />} />
+      </Routes>
     </>
   );
 }

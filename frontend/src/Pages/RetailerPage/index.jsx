@@ -1,8 +1,10 @@
-import React from 'react'
+import Layout from '../../Components/Layout'
 
 function RetailerPage() {
     return (
-        <div>RetailerPage</div>
+        <Layout sidebar>
+
+        </Layout>
     )
 }
 

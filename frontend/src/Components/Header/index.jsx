@@ -7,8 +7,8 @@ function Header() {
     const handleNonLoggedInLinks = () => {
         return (
             <>
-                <Navbar className="bg-body-tertiary">
-                    <Container>
+                <Navbar className="bg-body-tertiary "  >
+                    <Container style={{ zIndex: 1 }}>
                         <Navbar.Brand href="#home">
                             <img
                                 alt="IDGS Logo"
