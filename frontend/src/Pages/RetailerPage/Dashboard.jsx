@@ -1,6 +1,6 @@
 import Layout from '../../Components/Layout'
 
-function RetailerPage() {
+function Dashboard() {
     return (
         <Layout sidebar>
 
@@ -8,4 +8,4 @@ function RetailerPage() {
     )
 }
 
-export default RetailerPage
+export default Dashboard

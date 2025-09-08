@@ -1,7 +1,11 @@
 import React, { useState, useEffect } from "react";
 import LoginPage from "./Pages/LoginPage";
-import RetailerPage from "./Pages/RetailerPage";
 import { Route, Routes } from "react-router-dom";
+import Dashboard from "./Pages/RetailerPage/Dashboard";
+import MpeDistric from "./Pages/RetailerPage/MpeDistric";
+import Gumasta from "./Pages/RetailerPage/Gumasta";
+import Samagra from "./Pages/RetailerPage/Samagra";
+import FoodLicence from "./Pages/RetailerPage/FoodLicence";
 // import Loader from "./Components/Loader";
 
 function App() {
@@ -11,7 +15,13 @@ function App() {
     <>
       <Routes>
         <Route path="/" element={<LoginPage />} />
-        <Route path="/dashboard" element={<RetailerPage />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/mpedistric" element={<MpeDistric />} />
+        <Route path="/gumasta" element={<Gumasta />} />
+        <Route path="/samagra" element={<Samagra />} />
+        <Route path="/food-licence" element={<FoodLicence />} />
+
+
       </Routes>
     </>
   );

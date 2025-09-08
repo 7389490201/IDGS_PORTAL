@@ -1,14 +1,19 @@
 import React from 'react'
-import { Container, Navbar } from 'react-bootstrap'
+import { Container, Navbar, Nav, NavDropdown } from 'react-bootstrap'
 import lightLogo from '../../assets/Image/lightlogo.png'
 // import darkLogo from '../../assets/Image/darklogo.png'
+import { CiWallet } from "react-icons/ci";
+import { BiLogOutCircle } from "react-icons/bi";
+import { RiLockPasswordLine } from "react-icons/ri";
+import { RiLockPasswordFill } from "react-icons/ri";
 
 function Header() {
+    const token = localStorage.getItem("token")
     const handleNonLoggedInLinks = () => {
         return (
             <>
                 <Navbar className="bg-body-tertiary "  >
-                    <Container style={{ zIndex: 1 }}>
+                    <Container>
                         <Navbar.Brand href="#home">
                             <img
                                 alt="IDGS Logo"
@@ -25,8 +30,38 @@ function Header() {
         )
     }
 
+    const handleLoggedInLinks = () => {
+        return (
+            <Navbar className="bg-body-tertiary "  >
+                <Container>
+
+                    <Navbar.Collapse id="responsive-navbar-nav">
+                        <Nav className="ms-auto">
+                            <Nav.Link> <CiWallet />Wallet :450</Nav.Link>
+                            <NavDropdown title="Gaurav Soni" id="collapsible-nav-dropdown">
+                                <NavDropdown.Item href="#action/3.2">
+                                    siddhivinayakonline01@gmail.com
+                                </NavDropdown.Item>
+                                <NavDropdown.Item href="#action/3.2">
+                                    <RiLockPasswordFill /> <span>Change Password</span>
+                                </NavDropdown.Item>
+                                <NavDropdown.Item href="#action/3.2">
+                                    <BiLogOutCircle /> <span>Logout</span>
+                                </NavDropdown.Item>
+                            </NavDropdown>
+                        </Nav>
+
+                    </Navbar.Collapse>
+
+                </Container>
+            </Navbar>
+        )
+    }
+
     return <>
-        {handleNonLoggedInLinks()}
+        <Container>
+            {token ? handleLoggedInLinks() : handleNonLoggedInLinks()}
+        </Container>
     </>
 }
 
