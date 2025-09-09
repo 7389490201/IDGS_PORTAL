@@ -3,14 +3,16 @@ import Layout from '../../Components/Layout'
 import CardComponent from '../../Components/CardComponent'
 import imageSrc from "../../assets/Image/mpedistric.png"
 
+
+
 function MpeDistric() {
     return (
         <Layout sidebar>
             <CardComponent
                 imageSrc={imageSrc}
                 text={"Income Certificate"}
-                linkTo={"/mpedistric/form"}
-
+                linkTo={"/mpedistric/income-form"}
+                
             />
             <CardComponent
                 imageSrc={imageSrc}

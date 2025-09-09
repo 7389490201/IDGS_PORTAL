@@ -6,6 +6,7 @@ import MpeDistric from "./Pages/RetailerPage/MpeDistric";
 import Gumasta from "./Pages/RetailerPage/Gumasta";
 import Samagra from "./Pages/RetailerPage/Samagra";
 import FoodLicence from "./Pages/RetailerPage/FoodLicence";
+import IncomeForm from "./Pages/Form/IncomeForm";
 // import Loader from "./Components/Loader";
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
         <Route path="/gumasta" element={<Gumasta />} />
         <Route path="/samagra" element={<Samagra />} />
         <Route path="/food-licence" element={<FoodLicence />} />
+        <Route path="/mpedistric/income-form" element={<IncomeForm/>} />
 
 
       </Routes>
