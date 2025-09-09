@@ -17,6 +17,7 @@ function MpeDistric() {
             <CardComponent
                 imageSrc={imageSrc}
                 text={"Domicile Certificate"}
+                linkTo={"/mpedistric/domicile-form"}
             />
             <CardComponent
                 imageSrc={imageSrc}

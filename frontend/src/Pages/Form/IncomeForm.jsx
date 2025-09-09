@@ -1,10 +1,24 @@
-import React from "react";
+import React, { useState } from "react";
 import Form from "react-bootstrap/Form";
 import Button from "react-bootstrap/Button";
 import Container from "react-bootstrap/Container";
 import Input from "../../Components/Input";
 import { Col, Row } from "react-bootstrap";
+import { useNavigate } from "react-router-dom";
 const IncomeForm = () => {
+
+    const navigate = useNavigate();
+    // State for previews
+    const [aadharPreview, setAadharPreview] = useState(null);
+    const [formPreview, setFormPreview] = useState(null);
+
+    // Handle file change
+    const handleFileChange = (e, setPreview) => {
+        const file = e.target.files[0];
+        if (file) {
+            setPreview(URL.createObjectURL(file));
+        }
+    };
     return (
         <Container className="mt-5">
             <h2 className="text-center mb-4">Income Certificate Form</h2>
@@ -38,7 +52,7 @@ const IncomeForm = () => {
                             label="Full Name"
                             type="text"
                             placeholder="Enter Your Full Name"
-                             value={""}
+                            value={""}
                             onChange={() => { }}
                         />
                     </Col>
@@ -47,7 +61,7 @@ const IncomeForm = () => {
                             label="Father Name"
                             type="text"
                             placeholder="Enter Your Father Name"
-                             value={""}
+                            value={""}
                             onChange={() => { }}
                         />
                     </Col>
@@ -58,7 +72,7 @@ const IncomeForm = () => {
                             label="Date of Birth"
                             type="date"
                             placeholder="Select your DOB"
-                             value={""}
+                            value={""}
                             onChange={() => { }}
                         />
                     </Col>
@@ -98,7 +112,7 @@ const IncomeForm = () => {
                             label="Mobile Number"
                             type="number"
                             placeholder="Enter Your Mobile Number"
-                             value={""}
+                            value={""}
                             onChange={() => { }}
                         />
                     </Col>
@@ -120,7 +134,7 @@ const IncomeForm = () => {
                             label="Address"
                             type="text"
                             placeholder="Enter Your Address"
-                             value={""}
+                            value={""}
                             onChange={() => { }}
                         />
                     </Col>
@@ -135,7 +149,7 @@ const IncomeForm = () => {
                             label="Aadhar Number"
                             type="number"
                             placeholder="Enter Your Aadhar Number"
-                             value={""}
+                            value={""}
                             onChange={() => { }}
                         />
                     </Col>
@@ -143,9 +157,22 @@ const IncomeForm = () => {
                         <Input
                             label="Upload Aadhar"
                             type="file"
-                             value={""}
-                            onChange={() => { }}
+                            accept="image/*,application/pdf"
+                            onChange={(e) => { handleFileChange(e, setAadharPreview) }}
                         />
+                        {aadharPreview && (
+                            <div className="mt-2">
+                                {aadharPreview.endsWith(".pdf") ? (
+                                    <a href={aadharPreview} target="_blank">View PDF</a>
+                                ) : (
+                                    <img
+                                        src={aadharPreview}
+                                        alt="Aadhar Preview"
+                                        style={{ width: "200px", height: "200px", objectFit: "cover", borderRadius: "8px" }}
+                                    />
+                                )}
+                            </div>
+                        )}
                     </Col>
                 </Row>
                 <Row className="mt-3">
@@ -154,17 +181,30 @@ const IncomeForm = () => {
                             label="Income"
                             type="number"
                             placeholder="Enter Your Income"
-                             value={""}
+                            value={""}
                             onChange={() => { }}
                         />
                     </Col>
                     <Col md={6}>
                         <Input
-                            label="Upload Your Form"
+                            label="Upload Form"
                             type="file"
-                             value={""}
-                            onChange={() => { }}
+                            accept="image/*,application/pdf"
+                            onChange={(e) => handleFileChange(e, setFormPreview)}
                         />
+                        {formPreview && (
+                            <div className="mt-2">
+                                {formPreview.endsWith(".pdf") ? (
+                                    <a href={formPreview} target="_blank">View PDF</a>
+                                ) : (
+                                    <img
+                                        src={formPreview}
+                                        alt="Form Preview"
+                                        style={{ width: "200px", height: "200px", objectFit: "cover", borderRadius: "8px" }}
+                                    />
+                                )}
+                            </div>
+                        )}
                     </Col>
                 </Row>
 
@@ -177,8 +217,20 @@ const IncomeForm = () => {
                         />
                     </Col>
                 </Row>
-                {/* Submit Button */}
-                <div className="text-center mt-4">
+
+
+
+                <div className="d-flex justify-content-between mt-4">
+                    {/* Back Button */}
+                    <Button
+                        className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
+                        variant="success"
+                        type="button"
+                        onClick={() => navigate("/mpedistric")}
+                    >Back
+                    </Button>
+
+                    {/* Submit Button */}
                     <Button
                         className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
                         variant="success"
@@ -186,6 +238,8 @@ const IncomeForm = () => {
                     >Submit Application
                     </Button>
                 </div>
+
+
             </Form>
         </Container>
     );
