@@ -49,7 +49,7 @@ const Domicileform = () => {
                     </Col>
                     <Col md="auto">
                         <Button
-                            variant="success"
+                            variant="dark"
                             type="submit"
                             className="mb-3 fw-semibold h-100 px-5 py-2 px-5 py-2 rounded-pill fw-semibold shadow-sm"
                         > Check
@@ -203,8 +203,8 @@ const Domicileform = () => {
                 ))}
 
                 <Button
-                   className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
-                        variant="success"
+                    className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
+                    variant="dark"
                     type="button"
                     onClick={handleAddChild}
                 >+ Add Child
@@ -309,7 +309,7 @@ const Domicileform = () => {
                     {/* Back Button */}
                     <Button
                         className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
-                        variant="success"
+                        variant="dark"
                         type="button"
                         onClick={() => navigate("/mpedistric")}
                     >Back
@@ -318,7 +318,7 @@ const Domicileform = () => {
                     {/* Submit Button */}
                     <Button
                         className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
-                        variant="success"
+                        variant="dark"
                         type="submit"
                     >Submit Application
                     </Button>

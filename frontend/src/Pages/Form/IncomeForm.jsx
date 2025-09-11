@@ -36,7 +36,7 @@ const IncomeForm = () => {
                     </Col>
                     <Col md="auto">
                         <Button
-                            variant="success"
+                            variant="dark"
                             type="submit"
                             className="mb-3 fw-semibold h-100 px-5 py-2 px-5 py-2 rounded-pill fw-semibold shadow-sm"
                         > Check
@@ -224,7 +224,7 @@ const IncomeForm = () => {
                     {/* Back Button */}
                     <Button
                         className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
-                        variant="success"
+                        variant="dark"
                         type="button"
                         onClick={() => navigate("/mpedistric")}
                     >Back
@@ -233,7 +233,7 @@ const IncomeForm = () => {
                     {/* Submit Button */}
                     <Button
                         className="px-5 py-2 rounded-pill fw-semibold shadow-sm"
-                        variant="success"
+                        variant="dark"
                         type="submit"
                     >Submit Application
                     </Button>

@@ -8,6 +8,7 @@ import Samagra from "./Pages/RetailerPage/Samagra";
 import FoodLicence from "./Pages/RetailerPage/FoodLicence";
 import IncomeForm from "./Pages/Form/IncomeForm";
 import Domicileform from "./Pages/Form/DomicileForm";
+import CastForm from "./Pages/Form/CastForm";
 // import Loader from "./Components/Loader";
 
 function App() {
@@ -22,9 +23,9 @@ function App() {
         <Route path="/gumasta" element={<Gumasta />} />
         <Route path="/samagra" element={<Samagra />} />
         <Route path="/food-licence" element={<FoodLicence />} />
-        <Route path="/mpedistric/income-form" element={<IncomeForm/>} />
-        <Route path="/mpedistric/domicile-form" element={<Domicileform/>} />
-
+        <Route path="/mpedistric/income-form" element={<IncomeForm />} />
+        <Route path="/mpedistric/domicile-form" element={<Domicileform />} />
+        <Route path="/mpedistric/cast-form" element={<CastForm />} />
 
       </Routes>
     </>

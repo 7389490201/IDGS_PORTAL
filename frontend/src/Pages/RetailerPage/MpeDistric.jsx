@@ -22,6 +22,7 @@ function MpeDistric() {
             <CardComponent
                 imageSrc={imageSrc}
                 text={"Caste Certificate"}
+                linkTo={"/mpedistric/cast-form"}
             />
         </Layout>
     )
